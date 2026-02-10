@@ -1,0 +1,14 @@
+*.env
+*.key
+*.pem
+node_modules/
+data/
+media/
+uploads/
+*.db
+*.sql
+*.log
+*.tar.gz
+cache/
+redis-data/
+postgres-data/

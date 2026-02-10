@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="container">
+  <h1 class="gradient-text">{{ .Title | default "Blog" }}</h1>
+  <div class="post-list">
+    {{ range .Pages }}
+    <article class="post-card">
+      <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+      <time>{{ .Date.Format "January 2, 2006" }}</time>
+      <p>{{ .Summary }}</p>
+    </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

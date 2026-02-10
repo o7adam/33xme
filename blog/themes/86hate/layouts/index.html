@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="container">
+  <div class="hero">
+    <h1 class="gradient-text">86hate blog</h1>
+    <p class="tagline">Thoughts on spreading love and reducing hate</p>
+  </div>
+  <div class="post-list">
+    {{ range .Site.RegularPages }}
+    <article class="post-card">
+      <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+      <time>{{ .Date.Format "January 2, 2006" }}</time>
+      <p>{{ .Summary }}</p>
+    </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

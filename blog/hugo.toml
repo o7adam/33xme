@@ -1,0 +1,12 @@
+baseURL = "https://blog.86hate.com/"
+languageCode = "en-us"
+title = "86hate blog"
+theme = "86hate"
+
+[params]
+  description = "Thoughts on spreading love and reducing hate"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
